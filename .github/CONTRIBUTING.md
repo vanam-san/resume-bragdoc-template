@@ -87,7 +87,7 @@ If adding a new section to the resume or brag document:
 1. Create a `render-{section-name}` function in `functions.typ`
 2. Add an empty-input guard via `as-array(...)`: accept arrays, single values, and `""`/`none` (hidden fields)
 3. Follow the existing heading style (level 2 with horizontal rule)
-4. Document the function in this file or the README
+4. Document the function's fields in a comment above it in `functions.typ`, and update the README if users need to edit something new
 5. Use `ext-link` for URLs (handles pasted `https://…` without doubling) and `parse-bold` for user-facing text fields
 
 ## Questions?

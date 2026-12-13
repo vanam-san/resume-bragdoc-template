@@ -46,7 +46,7 @@ PDF builds include every page. The PNG previews show the first page of each exam
 
 ## GitHub releases
 
-Pushes to `master` create versioned resume PDF releases after both documents compile. Pull requests targeting `master` or `dev` and manual workflow runs check both PDFs using the same Compose image as local builds. Put `[skip release]` in the head commit message to skip publication for that push.
+Pushes to `master` create versioned resume PDF releases after both documents compile. Pull requests targeting `master` and manual workflow runs check both PDFs using the same Compose image as local builds. Put `[skip release]` in the head commit message to skip publication for that push.
 
 This upstream repository publishes both fictional demo PDFs. Copies and forks attach only the resume by default. A public repository exposes committed source files and previews regardless of which PDFs the release attaches.
 
