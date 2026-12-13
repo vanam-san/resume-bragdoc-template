@@ -1,10 +1,22 @@
 # Technical log
 
-Generated from commits reachable from local Git refs with upstream `master` at `b9b5619`. The checkout is non-shallow and includes the root commit `cd19c42`. Merge paths are measured against the first parent. Status codes use Git's `A` (added) and `M` (modified).
+Generated from commits reachable from upstream `master` at `93461e6`. The checkout is non-shallow and includes the root commit `cd19c42`. Merge paths are measured against the first parent. Status codes use Git's `A` (added) and `M` (modified).
 
 ## Documentation snapshot
 
-Adds the project instructions, architecture diagram, technical log, dependency inventory, and release log. The snapshot receives its commit ID when committed.
+Points the shared instructions at the `main` branch, parses each brag document project metric separately, drops the duplicate document metadata in `render-header`, removes the unused `dev` pull request trigger, clarifies the function documentation guidance, and refreshes this log and the release log. The snapshot receives its commit ID when committed.
+
+- `M` `.github/CONTRIBUTING.md`
+- `M` `.github/workflows/release.yml`
+- `M` `AGENTS.md`
+- `M` `README.md`
+- `M` `doc/releases.md`
+- `M` `doc/technical-log.md`
+- `M` `src/functions.typ`
+
+## `93461e6cf08019ea34fed8123fff68ef70afbc65`
+
+Adds the project instructions, architecture diagram, technical log, dependency inventory, and release log.
 
 - `A` `AGENTS.md`
 - `A` `doc/architecture.md`
@@ -28,26 +40,6 @@ Adds a default-branch workflow that intersects contributors with collaborators w
 ## `6e4a58ac7f5c2192216f3c3ccf662d66c01a4108`
 
 Moves builds to Compose-pinned Typst, refreshes sample content and previews, adds optional photo support, and revises release and contributor settings.
-
-- `M` `.github/CODE_OF_CONDUCT.md`
-- `M` `.github/CONTRIBUTING.md`
-- `M` `.github/dependabot.yml`
-- `M` `.github/release.yml`
-- `M` `.github/workflows/release.yml`
-- `M` `README.md`
-- `M` `TASKFILE.yml`
-- `A` `compose.yaml`
-- `M` `preview-bragdoc.png`
-- `M` `preview-resume.png`
-- `A` `src/Elmo.jpg`
-- `M` `src/bragdoc.typ`
-- `A` `src/fonts/OFL.txt`
-- `M` `src/functions.typ`
-- `M` `src/resume.typ`
-
-## `4a4d803dbec25b495654216454630dd0420e22ec`
-
-Applies the template refresh on another local ref, including Compose builds, optional photo support, and updated documentation and previews.
 
 - `M` `.github/CODE_OF_CONDUCT.md`
 - `M` `.github/CONTRIBUTING.md`

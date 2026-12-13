@@ -307,11 +307,7 @@
   review-period: "",
   photo: "",
 ) = {
-  set document(
-    author: name,
-    title: name + " - Brag Document",
-  )
-
+  // Document metadata comes from cvinit(author:, title:).
   let period = if review-period != "" {
     block(width: 100%)[
       #set text(style: "italic", fill: rgb("#555555"))
@@ -701,9 +697,8 @@
           - #parse-bold(hi)
         ]
         #if valid-metrics.len() > 0 [
-          - #text(weight: "bold")[Key Metrics:] #parse-bold(
-              valid-metrics.join(", "),
-            )
+          // Parse each metric separately so an unclosed * cannot bold the next one.
+          - #text(weight: "bold")[Key Metrics:] #valid-metrics.map(parse-bold).join([, ])
         ]
       ]
     }
